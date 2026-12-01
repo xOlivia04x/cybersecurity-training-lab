@@ -9,6 +9,12 @@ A beginner-friendly, CyberPatriot-inspired Python simulation that teaches securi
 - Student activity guide and instructor lesson plan
 - Automated unit tests
 
+## Program Demonstration
+
+The simulator provides real-time scoring as students identify and correct security vulnerabilities.
+
+![Cybersecurity Training Lab Demo](demo.png)
+
 ## Getting started
 Requires Python 3. No external packages or administrator privileges are needed.
 
