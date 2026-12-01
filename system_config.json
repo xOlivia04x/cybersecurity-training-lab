@@ -1,0 +1,12 @@
+{
+  "unauthorized_account": true,
+  "excess_admin_privileges": true,
+  "minimum_password_length": 6,
+  "firewall_enabled": false,
+  "updates_enabled": false,
+  "guest_access": true,
+  "private_files_public": true,
+  "unused_service_enabled": true,
+  "automatic_login": true,
+  "screen_lock_enabled": false
+}
